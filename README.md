@@ -72,7 +72,7 @@ Review the following bullet points for specific details:
 
 ## Controls Compliance Checklist
 
-| : **Control** : | : **Yes/No** : |
+| **Control** | **Yes/No** |
 | --- | --- |
 | Least Privilege | Y/N |
 | Disaster recovery plans | Y/N |
