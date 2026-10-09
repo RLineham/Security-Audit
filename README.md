@@ -72,18 +72,19 @@ Review the following bullet points for specific details:
 
 ## Controls Compliance Checklist
 
-|:**Control**:|:**Yes/No**:|
-|Least Privilege|Y/N|
-|Disaster recovery plans|Y/N|
-|Password policies|Y/N|
-|Separation of duties|Y/N|
-|Firewall|Y/N|
-|Intrusion detection system (IDS)|Y/N|
-|Backups|Y/N|
-|Antivirus software|Y/N|
-|Manual monitoring, maintenance, and intervention for legacy systems|Y/N|
-|Encryption|Y/N|
-|Password management system|Y/N|
-|Locks (offices, storefront, warehouse)|Y/N|
-|Closed-circuit television (CCTV) surveillance|Y/N|
-|Fire detection/prevention (fire alarm, sprinkler system, etc.)|Y/N|
+| :**Control**: | :**Yes/No**: |
+| --- | --- |
+| Least Privilege | Y/N |
+| Disaster recovery plans | Y/N |
+| Password policies | Y/N |
+| Separation of duties | Y/N |
+| Firewall | Y/N |
+| Intrusion detection system (IDS) | Y/N |
+| Backups | Y/N |
+| Antivirus software | Y/N |
+| Manual monitoring, maintenance, and intervention for legacy systems | Y/N |
+| Encryption | Y/N |
+| Password management system | Y/N |
+| Locks (offices, storefront, warehouse) | Y/N |
+| Closed-circuit television (CCTV) surveillance | Y/N |
+| Fire detection/prevention (fire alarm, sprinkler system, etc.) | Y/N |
