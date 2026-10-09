@@ -80,7 +80,7 @@ Review the following bullet points for specific details:
 | Separation of duties | N |
 | Firewall | Y |
 | Intrusion detection system (IDS) | N |
-| Backups | Y/N |
+| Backups | N |
 | Antivirus software | Y |
 | Manual monitoring, maintenance, and intervention for legacy systems | N |
 | Encryption | N |
