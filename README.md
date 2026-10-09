@@ -34,12 +34,12 @@ security posture.
 
 ## Risk assessment
 
-### Risk description*
+### Risk description
 Currently, there is inadequate management of assets. Additionally, Botium Toys does not have all
 of the proper controls in place and may not be fully compliant with U.S. and international
 regulations and standards.
 
-### Control best practices*
+### Control best practices
 The first of the five functions of the NIST CSF is Identify. Botium Toys will need to dedicate
 resources to identify assets so they can appropriately manage them. Additionally, they will need
 to classify existing assets and determine the impact of the loss of existing assets, including
@@ -70,21 +70,31 @@ Review the following bullet points for specific details:
 - While legacy systems are monitored and maintained, there is no regular schedule in place for these tasks and intervention methods are unclear.
 - The store’s physical location, which includes Botium Toys’ main offices, store front, and warehouse of products, has sufficient locks, up-to-date closed-circuit television (CCTV) surveillance, as well as functioning fire detection and prevention systems
 
-## Controls Compliance Checklist
+## Controls Assessment Checklist
 
 | **Control** | **Yes/No** |
 | --- | --- |
-| Least Privilege | Y/N |
-| Disaster recovery plans | Y/N |
-| Password policies | Y/N |
-| Separation of duties | Y/N |
-| Firewall | Y/N |
-| Intrusion detection system (IDS) | Y/N |
+| Least Privilege | N |
+| Disaster recovery plans | N |
+| Password policies | N |
+| Separation of duties | N |
+| Firewall | Y |
+| Intrusion detection system (IDS) | N |
 | Backups | Y/N |
-| Antivirus software | Y/N |
-| Manual monitoring, maintenance, and intervention for legacy systems | Y/N |
-| Encryption | Y/N |
-| Password management system | Y/N |
-| Locks (offices, storefront, warehouse) | Y/N |
-| Closed-circuit television (CCTV) surveillance | Y/N |
-| Fire detection/prevention (fire alarm, sprinkler system, etc.) | Y/N |
+| Antivirus software | Y |
+| Manual monitoring, maintenance, and intervention for legacy systems | N |
+| Encryption | N |
+| Password management system | N |
+| Locks (offices, storefront, warehouse) | Y |
+| Closed-circuit television (CCTV) surveillance | Y |
+| Fire detection/prevention (fire alarm, sprinkler system, etc.) | Y |
+
+## Compliance Assessment Checklist
+
+### Payment Card Industry Data Security Standard (PCI DSS)
+| **Best Practice** | **Yes/No** |
+| --- | --- |
+| Only authorized users have access to customers’ credit card information. | Y/N |
+| Credit card information is stored, accepted, processed, and transmitted internally, in a secure environment. | Y/N |
+| Implement data encryption procedures to better secure credit card transaction touchpoints and data. | Y/N |
+| Adopt secure password management policies | Y/N |
