@@ -111,7 +111,7 @@ Review the following bullet points for specific details:
 | User access policies are established. | N |
 | Sensitive data (PII/SPII) is confidential/private. | N |
 | Data integrity ensures the data is consistent, complete, accurate, and has been validated. | Y |
-| Data is available to individuals authorized to access it. | Y |
+| Data is available to individuals authorized to access it. | N |
 
 ## Recommendations
 
