@@ -89,10 +89,28 @@ Review the following bullet points for specific details:
 
 ## Compliance Assessment Checklist
 
-### Payment Card Industry Data Security Standard (PCI DSS)
+### *Payment Card Industry Data Security Standard (PCI DSS)*
 | **Best Practice** | **Yes/No** |
 | --- | --- |
 | Only authorized users have access to customers’ credit card information. | Y/N |
 | Credit card information is stored, accepted, processed, and transmitted internally, in a secure environment. | Y/N |
 | Implement data encryption procedures to better secure credit card transaction touchpoints and data. | Y/N |
-| Adopt secure password management policies | Y/N |
+| Adopt secure password management policies. | Y/N |
+
+### *General Data Protection Regulation (GDPR)*
+| **Best Practice** | **Yes/No** |
+| --- | --- |
+| E.U. customers’ data is kept private/secured. | Y/N |
+| There is a plan in place to notify E.U. customers within 72 hours if their data is compromised/there is a breach. | Y/N |
+| Ensure data is properly classified and inventorie. | Y/N |
+| Enforce privacy policies, procedures, and processes to properly document and maintain data. | Y/N |
+
+### *System and Organizations Controls (SOC type 1, SOC type 2)*
+| **Best Practice** | **Yes/No** |
+| --- | --- |
+| User access policies are established. | Y/N |
+| Sensitive data (PII/SPII) is confidential/private. | Y/N |
+| Data integrity ensures the data is consistent, complete, accurate, and has been validated. | Y/N |
+| Data is available to individuals authorized to access it. | Y/N |
+
+## Recommendations
