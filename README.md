@@ -117,7 +117,7 @@ Review the following bullet points for specific details:
 
 ## Recommendations
 
-This secuirty audit had identified that Botium Toys' existing security policies and infrastructure fails to meet regulatory compliance with regards to PCI DSS, GDPR and SOC. Thus, the business is at high risk of incuring financial losses such as damages and fines. User data such as PII and SPII is at risk of unauthorized access which poses a reputational risk to the business.
+This secuirty audit has identified that Botium Toys' existing security policies and infrastructure fails to meet regulatory compliance with regards to PCI DSS, GDPR and SOC. Thus, the business is at high risk of incuring financial losses such as damages and fines. User data such as PII and SPII is at risk of unauthorized access which poses a reputational risk to the business.
 
 To improve Botium Toys' security posture and ensure confidentiality of sensitive data, it is recommended to introduce and enforce further administrative controls such as:
 - Access controls pertaining to least privilege and separation of duties;
